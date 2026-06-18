@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEURAL_ESCAPE // Siberpunk İnteraktif Terminal</title>
+    <meta name="description" content="Matrix temalı, metin tabanlı interaktif siberpunk kaçış oyunu. Karanlıktan kurtulup özgürlüğüne ulaşabilecek misin?">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts Share Tech Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- CRT Effect Layers -->
+    <div class="crt-curve"></div>
+    <div class="scanlines"></div>
+    <div class="screen-flicker"></div>
+    
+    <div class="terminal-container">
+        <!-- Terminal Header -->
+        <header class="terminal-header">
+            <div class="header-info">
+                <span class="status-indicator online">●</span>
+                <span class="header-title">HOST: NODE_9012_DECRYPTED</span>
+            </div>
+            <div class="header-controls">
+                <button id="sound-toggle" class="terminal-btn btn-sm" aria-label="Sesi Kapat/Aç">
+                    [ SES: AÇIK ]
+                </button>
+            </div>
+        </header>
+        
+        <!-- Terminal Screen Area -->
+        <main class="terminal-screen" id="screen-clickarea">
+            <div class="system-logs">
+                <div class="log-line">SECURE_SHELL v4.81... INITIALIZING</div>
+                <div class="log-line">NEURAL_LINK: STABLE (9.8 ms)</div>
+                <div class="log-line">WARNING: COGNITIVE OVERRIDE ENGAGED</div>
+                <div class="log-line">--------------------------------------------------</div>
+            </div>
+            
+            <div id="story-wrapper">
+                <div id="story-text"></div>
+                <span class="cursor" id="terminal-cursor">_</span>
+            </div>
+
+            <div id="skip-tip" class="skip-tip-style">Yazmayı hızlandırmak için ekrana tıklayın veya ENTER tuşuna basın</div>
+
+            <div id="choices-container">
+                <!-- Dynamically generated buttons go here -->
+            </div>
+        </main>
+        
+        <!-- Terminal Footer -->
+        <footer class="terminal-footer">
+            <span>SYS_STATUS: ACTIVE</span>
+            <span>LOC_TIME: <span id="system-time">21:28:00</span></span>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sisteme Giriş</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-color: black; color: #00ff00; font-family: monospace; text-align: center; padding-top: 100px;">
+
+    <div id="game-container">
+        <h1>SİBERPUNK SİMÜLASYONUNA GİRİŞ</h1>
+        <p>Ajan, lütfen sisteme kayıt olmak için bir kimlik (takma ad) belirle:</p>
+
+        <input type="text" id="username" placeholder="Takma Adınız"
+            style="background: black; color: #00ff00; border: 1px solid #00ff00; padding: 10px; font-family: monospace; width: 50%; font-size: 16px;">
+        <br><br>
+
+        <button onclick="sistemeGir()"
+            style="background: black; color: #00ff00; border: 1px solid #00ff00; padding: 10px 20px; cursor: pointer; font-family: monospace; font-size: 16px;">
+            [ SİSTEME GİRİŞ YAP ]
+        </button>
+    </div>
+
+    <script>
+        // Bu kısım hocanın istediği "Basit Veritabanı" (LocalStorage) kayıt kısmıdır
+        function sistemeGir() {
+            let user = document.getElementById('username').value;
+            if (user === "") {
+                alert("Lütfen bir isim girin!");
+                return;
+            }
+            // Kullanıcı adını tarayıcının yerel veritabanına kaydet
+            localStorage.setItem("aktifOyuncu", user);
+
+            // Kayıt başarılıysa ana oyuna (index.html) yönlendir
+            window.location.href = "index.html";
+        }
+    </script>
+</body>
+
+</html>
